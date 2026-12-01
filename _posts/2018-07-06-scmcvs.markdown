@@ -12,7 +12,7 @@ license: "GNU LGPL 3"
 developers: "Julien Henry"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "integration"
+category: "integración"
 description: "Provides SCM CVS integration"
 details: ""
 seo:

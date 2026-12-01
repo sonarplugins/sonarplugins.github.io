@@ -12,7 +12,7 @@ license: "Commercial"
 developers: "Antonio Calero"
 sonarqube_version: "[7.9,LATEST]"
 sonarqube_community_build_version: "[7.9,LATEST]"
-category: "visualization/reporting"
+category: "visualización/informes"
 description: "SonarQube 3D Code Metrics Plugin"
 details: ""
 seo:

@@ -12,7 +12,7 @@ license: "GPL v3"
 developers: "unknown"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "external analysers"
+category: "analizadores externos"
 description: "Provides rules to reduce the environmental footprint of your Android applications"
 details: ""
 seo:

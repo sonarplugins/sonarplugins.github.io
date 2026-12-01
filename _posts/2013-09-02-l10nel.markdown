@@ -12,7 +12,7 @@ license: "GNU LGPL 3"
 developers: "Papapetrou Patroklos"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "localization"
+category: "localización"
 description: "Language Pack for Greek"
 details: ""
 seo:

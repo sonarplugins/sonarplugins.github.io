@@ -12,7 +12,7 @@ license: "Apache License, Version 2.0"
 developers: "Martin Gluhak,Andreas Maller,Daniel Strmecki"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "external analysers"
+category: "analizadores externos"
 description: "Plugin containing custom Sonar rules for AEM development based on IBM iX internal guidelines"
 details: ""
 seo:

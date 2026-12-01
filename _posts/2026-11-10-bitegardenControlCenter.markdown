@@ -12,7 +12,7 @@ license: "Commercial"
 developers: "bitegarden"
 sonarqube_version: "[2025.1,LATEST]"
 sonarqube_community_build_version: "[24.12.0.100206,LATEST]"
-category: "admin tools"
+category: "herramientas de administración"
 description: "Manage SonarQube projects, users and security hotspots from one administration interface. Search and filter projects, apply bulk actions and download a free 14-day trial."
 details: ""
 seo:

@@ -12,7 +12,7 @@ license: "GPL v3"
 developers: "unknown"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "external analysers"
+category: "analizadores externos"
 description: "Provide a list of static code analyzers (for Python language) to highlight code structures that may have a negative ecological impact: energy and resources over-consumption, \"fatware\", shortening terminals' lifespan, etc."
 details: ""
 seo:

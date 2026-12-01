@@ -12,7 +12,7 @@ license: "Apache License, Version 2.0"
 developers: "Eric Le Goff,Philipp Fruck,Thibault Falque"
 sonarqube_version: "[10.4,LATEST]"
 sonarqube_community_build_version: "[10.4,LATEST]"
-category: "languages"
+category: "lenguajes"
 description: "Code Analyzer for Rust"
 details: ""
 seo:

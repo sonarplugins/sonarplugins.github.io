@@ -12,7 +12,7 @@ license: "GNU LGPL v3"
 developers: "Alexey Lustin, Nikita Gryzlov"
 sonarqube_version: "[7.9,LATEST]"
 sonarqube_community_build_version: "[7.9,LATEST]"
-category: "localization"
+category: "localización"
 description: "Language pack for Russian"
 details: ""
 seo:

@@ -12,7 +12,7 @@ license: "Commercial"
 developers: "bitegarden"
 sonarqube_version: "[8.0,LATEST]"
 sonarqube_community_build_version: "[7.9.6,LATEST]"
-category: "additional metrics"
+category: "métricas adicionales"
 description: "Install plugins by uploading JAR files from the SonarQube administration interface. Browse, update and remove bitegarden plugins with Universal Plugin Manager. Download it for free."
 details: ""
 seo:

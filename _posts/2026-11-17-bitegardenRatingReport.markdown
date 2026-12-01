@@ -12,7 +12,7 @@ license: "Commercial"
 developers: "bitegarden"
 sonarqube_version: "[8.0,LATEST]"
 sonarqube_community_build_version: "[7.9.6,LATEST]"
-category: "visualization/reporting"
+category: "visualización/informes"
 description: "Get severity-based ratings for SonarQube rule tags, with issue counts and severity breakdowns in a project report. Explore more quality characteristics and download a free 14-day trial."
 details: ""
 seo:

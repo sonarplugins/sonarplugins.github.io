@@ -12,7 +12,7 @@ license: "GNU LGPL 3"
 developers: "Tobias Gruetzmacher"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "languages"
+category: "lenguajes"
 description: "Enables scanning of Groovy source files"
 details: ""
 seo:

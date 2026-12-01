@@ -12,7 +12,7 @@ license: "unknown"
 developers: "unknown"
 sonarqube_version: "[2026.1,LATEST]"
 sonarqube_community_build_version: "[2026.1,LATEST]"
-category: "visualization/reporting"
+category: "visualización/informes"
 description: "CycloneDX Sunshine SBOM Visualization for SonarQube projects"
 details: ""
 seo:

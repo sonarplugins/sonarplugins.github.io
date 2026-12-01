@@ -12,7 +12,7 @@ license: "GNU General Public License, v3"
 developers: "Dirk Mahler"
 sonarqube_version: "[7.9,LATEST]"
 sonarqube_community_build_version: "[7.9,LATEST]"
-category: "external analysers"
+category: "analizadores externos"
 description: "Analyze issues reported by jQAssistant."
 details: ""
 seo:

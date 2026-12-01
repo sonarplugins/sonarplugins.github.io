@@ -12,7 +12,7 @@ license: "Commercial"
 developers: "bitegarden"
 sonarqube_version: "[8.0,LATEST]"
 sonarqube_community_build_version: "[7.9.6,LATEST]"
-category: "visualization/reporting"
+category: "visualización/informes"
 description: "Aggregate SonarQube project metrics across your instance, custom groups or project tags. Review quality gates, coverage and security, and export PDF reports. Download a free 14-day trial."
 details: ""
 seo:

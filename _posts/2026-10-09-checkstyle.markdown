@@ -12,7 +12,7 @@ license: "LGPL-3.0"
 developers: "Daniel Muehlbachler-Pietrzykowski,Roman Ivanov,Richard Veach,Evgeny Mandrikov,Michael Gumowski,Nicolas Peru"
 sonarqube_version: "[2025.2,LATEST]"
 sonarqube_community_build_version: "[25.2,LATEST]"
-category: "external analysers"
+category: "analizadores externos"
 description: "Provide Checkstyle rules for Java projects"
 details: ""
 seo:

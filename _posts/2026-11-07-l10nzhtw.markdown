@@ -12,7 +12,7 @@ license: "GNU LGPL 3"
 developers: "Tim Lee"
 sonarqube_version: "[26.11,LATEST]"
 sonarqube_community_build_version: "[26.11,LATEST]"
-category: "localization"
+category: "localización"
 description: "SonarQube Traditional Chinese Language Pack (not compatible with the \"Chinese Pack\" which uses Simplified Chinese)"
 details: ""
 seo:
