@@ -12,7 +12,7 @@ license: "The MIT License (MIT)"
 developers: "Hosam Kamel,Michael Johnson"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "integración"
+category: "integration"
 description: "Allows the use of Azure Active Directory as an authentication source for SonarQube."
 details: ""
 seo:

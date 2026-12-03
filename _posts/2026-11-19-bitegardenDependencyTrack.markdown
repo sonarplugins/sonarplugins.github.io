@@ -12,7 +12,7 @@ license: "Commercial"
 developers: "bitegarden"
 sonarqube_version: "[8.0,LATEST]"
 sonarqube_community_build_version: "[7.9.6,LATEST]"
-category: "visualización/informes"
+category: "visualization/reporting"
 description: "View Dependency Track vulnerabilities, affected components and Risk Score inside SonarQube Server. Review findings by severity and download a free 14-day trial."
 details: ""
 seo:

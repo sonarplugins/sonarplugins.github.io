@@ -12,7 +12,7 @@ license: "Commercial (free)"
 developers: "bitegarden"
 sonarqube_version: "[7.9,LATEST]"
 sonarqube_community_build_version: "[7.9,LATEST]"
-category: "métricas adicionales"
+category: "additional metrics"
 description: "Add free SonarQube metrics for rules compliance, dead code issues, estimated development cost and total technical debt. Download Metrics Pack and check version compatibility before installation."
 details: ""
 seo:

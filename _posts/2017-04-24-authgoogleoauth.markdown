@@ -11,7 +11,7 @@ license: "GNU LGPL 3"
 developers: "Julien Lancelot,Deven Phillips"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "integración"
+category: "integration"
 description: "Delegate Authentication to Google"
 details: ""
 seo:
