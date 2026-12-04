@@ -12,7 +12,7 @@ license: "Commercial (free)"
 developers: "bitegarden"
 sonarqube_version: "[8.0,LATEST]"
 sonarqube_community_build_version: "[7.9.6,LATEST]"
-category: "herramientas de administración"
+category: "admin tools"
 description: "Manage your SonarQube Server plugins easily with a user-friendly interface designed for installation and updates"
 details: ""
 seo:

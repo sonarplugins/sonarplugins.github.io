@@ -12,7 +12,7 @@ license: "Commercial"
 developers: "bitegarden"
 sonarqube_version: "[8.0,LATEST]"
 sonarqube_community_build_version: "[7.9.6,LATEST]"
-category: "visualización/informes"
+category: "visualization/reporting"
 description: "Assess SonarQube technical debt with SQALE ratings, debt pyramids and remediation costs. Explore debt distribution, export PDF reports and download a free 14-day trial."
 details: ""
 seo:

@@ -12,7 +12,7 @@ license: "GNU LGPL 3"
 developers: "Jonah Jeleniewski,The Agile Excuse Team - Monash University,Sandro Luck,Fabricio Colombo,Przemyslaw Kociolek,Michal Wojcik"
 sonarqube_version: "[10.8,LATEST]"
 sonarqube_community_build_version: "[24.12,LATEST]"
-category: "lenguajes"
+category: "languages"
 description: "Code Analyzer for Delphi"
 details: ""
 seo:

@@ -12,7 +12,7 @@ license: "Commercial"
 developers: "bitegarden"
 sonarqube_version: "[8.0,LATEST]"
 sonarqube_community_build_version: "[7.9.6,LATEST]"
-category: "visualización/informes"
+category: "visualization/reporting"
 description: "Assess SonarQube findings against OWASP, CWE and ASVS standards. Generate PDF security reports with bitegarden. Try it free for 14 days."
 details: ""
 seo:

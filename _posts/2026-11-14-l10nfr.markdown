@@ -12,7 +12,7 @@ license: "GNU LGPL 3"
 developers: "unknown"
 sonarqube_version: "[26.11,LATEST]"
 sonarqube_community_build_version: "[26.11,LATEST]"
-category: "localización"
+category: "localization"
 description: "Language Pack for French"
 details: ""
 seo:

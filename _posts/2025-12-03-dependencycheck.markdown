@@ -12,7 +12,7 @@ license: "GNU LGPL 3"
 developers: "Steve Springett,Philipp Dallig"
 sonarqube_version: "[7.9,LATEST]"
 sonarqube_community_build_version: "[7.9,LATEST]"
-category: "integración"
+category: "integration"
 description: "Integrates Dependency-Check reports into SonarQube"
 details: ""
 seo:

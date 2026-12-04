@@ -12,7 +12,7 @@ license: "GNU LGPL v3"
 developers: "Alexey Sosnoviy, Nikita Fedkin"
 sonarqube_version: "[2025.4.1,LATEST]"
 sonarqube_community_build_version: "[25.4,LATEST]"
-category: "lenguajes"
+category: "languages"
 description: "Code Analyzer for 1C (BSL)"
 details: ""
 seo:

@@ -12,7 +12,7 @@ license: "GNU LGPL 3"
 developers: "unknown"
 sonarqube_version: "[7.9,LATEST]"
 sonarqube_community_build_version: "[7.9,LATEST]"
-category: "localización"
+category: "localization"
 description: "Language Pack for Japanese"
 details: ""
 seo:

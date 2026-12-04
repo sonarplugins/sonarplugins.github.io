@@ -12,7 +12,7 @@ license: "GNU AGPL 3"
 developers: "unknown"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "lenguajes"
+category: "languages"
 description: "Code Analyzer for Gosu"
 details: ""
 seo:

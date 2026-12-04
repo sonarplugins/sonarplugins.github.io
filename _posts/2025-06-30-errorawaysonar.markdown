@@ -12,7 +12,7 @@ license: "Apache License, Version 2.0"
 developers: "Guillaume Toison"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "analizadores externos"
+category: "external analysers"
 description: "Analyze Java Code with ErrorProne, NullAway, errorprone-slf4j and Picnic ErrorProne support"
 details: ""
 seo:

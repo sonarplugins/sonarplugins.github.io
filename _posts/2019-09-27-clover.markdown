@@ -12,7 +12,7 @@ license: "GNU LGPL 3"
 developers: "Eric Hartmann,Julien Henry,Evgeny Mandrikov,Olivier Gaudin,Simon Brandhof"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "cobertura"
+category: "coverage"
 description: "Provides the ability to compute coverage with Clover"
 details: ""
 seo:

@@ -12,7 +12,7 @@ license: "unknown"
 developers: "unknown"
 sonarqube_version: "[7.9,LATEST]"
 sonarqube_community_build_version: "[7.9,LATEST]"
-category: "analizadores externos"
+category: "external analysers"
 description: "Adds rules for Magento2 PHP development"
 details: ""
 seo:
