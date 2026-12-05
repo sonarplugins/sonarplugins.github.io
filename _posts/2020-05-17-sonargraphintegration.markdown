@@ -12,7 +12,7 @@ license: "Apache License 2"
 developers: "Ingmar Kellner,Andreas Hoyer,Dietmar Menges"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "analizadores externos"
+category: "external analysers"
 description: "Provides support for Sonargraph 8+'s architecture governance features, accompanied by metrics about cyclic dependencies and other structural aspects."
 details: ""
 seo:

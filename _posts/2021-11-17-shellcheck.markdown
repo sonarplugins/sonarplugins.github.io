@@ -12,7 +12,7 @@ license: "Apache License, Version 2.0"
 developers: "Sylvain Baudoin"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "lenguajes"
+category: "languages"
 description: "Enables scanning of shell scripts"
 details: ""
 seo:

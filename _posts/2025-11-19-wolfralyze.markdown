@@ -12,7 +12,7 @@ license: "AGPL-3.0"
 developers: "unknown"
 sonarqube_version: "[7.9,LATEST]"
 sonarqube_community_build_version: "[7.9,LATEST]"
-category: "lenguajes"
+category: "languages"
 description: "Code Quality and Security for Wolfram Mathematica"
 details: ""
 seo:

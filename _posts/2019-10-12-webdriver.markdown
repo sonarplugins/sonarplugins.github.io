@@ -12,7 +12,7 @@ license: "unknown"
 developers: "unknown"
 sonarqube_version: "[9.9,LATEST]"
 sonarqube_community_build_version: "[9.9,LATEST]"
-category: "analizadores externos"
+category: "external analysers"
 description: "Analyzer for WebDriver (Selenium or Appium) tests."
 details: ""
 seo:
